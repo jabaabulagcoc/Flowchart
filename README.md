@@ -1,4 +1,6 @@
-flowchart TD
+# Cinema Booking System Flowchart
+ ```mermaid
+ flowchart TD
     %% === START & ENTRY POINT ===
     START([START]) --> ACCESS[Access Website]
     ACCESS --> ROLE{Select User Type}
